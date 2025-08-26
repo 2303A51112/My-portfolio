@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>College Fest 2025</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #121a33;
+      --text: #e8ecf4;
+      --muted: #a7b0c0;
+      --accent: #67e8f9;
+      --accent-2: #a78bfa;
+      --ring: rgba(103,232,249,0.35);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--text);
+      background:
+        radial-gradient(1200px 600px at 80% -10%, rgba(167,139,250,0.07), transparent 60%),
+        radial-gradient(1000px 500px at -10% 20%, rgba(103,232,249,0.08), transparent 60%),
+        var(--bg);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+    header {
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      background: linear-gradient(180deg, rgba(255,255,255,0.04), transparent);
+      position: sticky;
+      top: 0;
+      backdrop-filter: saturate(140%) blur(8px);
+      z-index: 10;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 16px; }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .logo {
+      width: 36px; height: 36px; border-radius: 12px;
+      background: radial-gradient(circle at 30% 30%, var(--accent), var(--accent-2));
+      box-shadow: 0 0 0 6px var(--ring), 0 10px 20px rgba(0,0,0,0.35);
+    }
+    h1 { font-size: clamp(1.6rem, 2.5vw + 1rem, 2.6rem); margin: 0; letter-spacing: 0.3px; }
+    .subtitle { color: var(--muted); margin-top: 2px; }
+
+    .hero {
+      padding: 48px 16px 24px;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: clamp(1.4rem, 2.2vw + 1rem, 2.2rem);
+      margin: 0 0 8px 0;
+    }
+    .pill {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(167,139,250,0.15);
+      border: 1px solid rgba(167,139,250,0.35);
+      color: #eae7ff;
+      font-size: 0.9rem;
+    }
+
+    section { padding: 28px 16px; }
+    .card {
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 18px;
+      padding: 18px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25), inset 0 1px 0 rgba(255,255,255,0.05);
+    }
+
+    /* Schedule table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      overflow: hidden;
+      border-radius: 12px;
+    }
+    thead th {
+      text-align: left;
+      font-weight: 600;
+      padding: 12px 14px;
+      background: rgba(103,232,249,0.12);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    tbody td {
+      padding: 12px 14px;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      color: #e9eef7;
+    }
+    tbody tr:hover td {
+      background: rgba(255,255,255,0.03);
+    }
+    .tag {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(103,232,249,0.4);
+      background: rgba(103,232,249,0.12);
+      font-size: 0.8rem;
+      color: #d9fbff;
+    }
+
+    /* Gallery */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+    figure {
+      margin: 0;
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.25);
+    }
+    figure img {
+      display: block;
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    figcaption {
+      padding: 10px 12px;
+      font-size: 0.95rem;
+      color: var(--muted);
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+
+    footer {
+      text-align: center;
+      padding: 26px 16px 40px;
+      color: var(--muted);
+    }
+
+    /* Responsive helpers */
+    @media (min-width: 760px) {
+      .two-col {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        gap: 18px;
+      }
+    }
+    a.btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(103,232,249,0.4);
+      background: rgba(103,232,249,0.08);
+      color: var(--text);
+      text-decoration: none;
+    }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container brand">
+      <div class="logo" aria-hidden="true"></div>
+      <div>
+        <h1>Annual College Fest 2025</h1>
+        <div class="subtitle">Celebrate talent • Tech • Culture • Fun</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="pill">August 28–30, 2025 • Campus Grounds</span>
+      <h2>Your 3‑day extravaganza of code, culture, and creativity</h2>
+      <p class="subtitle">Below is the official schedule and a quick look at memories from previous fests.</p>
+      <a class="btn" href="#schedule">Jump to Schedule</a>
+      <a class="btn" href="#gallery">View Gallery</a>
+    </section>
+
+    <section id="schedule" class="two-col">
+      <div class="card">
+        <h3>Event Schedule</h3>
+        <table aria-describedby="schedule-help">
+          <thead>
+            <tr>
+              <th>Event</th>
+              <th>Date</th>
+              <th>Time</th>
+              <th>Venue</th>
+              <th>Type</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Coding Contest (HackSprint)</td>
+              <td>Aug 28, 2025</td>
+              <td>09:30 – 13:30</td>
+              <td>Lab Block 2</td>
+              <td><span class="tag">Technical</span></td>
+            </tr>
+            <tr>
+              <td>Paper Presentation</td>
+              <td>Aug 28, 2025</td>
+              <td>14:30 – 17:00</td>
+              <td>Seminar Hall A</td>
+              <td><span class="tag">Academic</span></td>
+            </tr>
+            <tr>
+              <td>Workshop: Intro to AI/ML</td>
+              <td>Aug 29, 2025</td>
+              <td>10:00 – 12:00</td>
+              <td>Innovation Lab</td>
+              <td><span class="tag">Workshop</span></td>
+            </tr>
+            <tr>
+              <td>Sports Meet</td>
+              <td>Aug 29, 2025</td>
+              <td>15:00 – 18:00</td>
+              <td>Main Ground</td>
+              <td><span class="tag">Sports</span></td>
+            </tr>
+            <tr>
+              <td>Cultural Night</td>
+              <td>Aug 30, 2025</td>
+              <td>18:30 – 21:30</td>
+              <td>Open Air Theatre</td>
+              <td><span class="tag">Cultural</span></td>
+            </tr>
+          </tbody>
+        </table>
+        <div id="schedule-help" class="sr-only">Schedule lists event name, date, time, venue, and type.</div>
+      </div>
+
+      <div class="card">
+        <h3>Notes</h3>
+        <ul>
+          <li>On-spot registrations close 30 minutes before each event.</li>
+          <li>Carry your college ID; outsiders need entry passes.</li>
+          <li>Follow the campus code of conduct at all times.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="gallery" class="card">
+      <h3>Fest Gallery</h3>
+      <div class="grid">
+        <figure>
+          <img src="https://picsum.photos/seed/fest-stage/800/600" alt="Students performing on a lit stage during cultural night">
+          <figcaption>Cultural Night — Dance & Music</figcaption>
+        </figure>
+        <figure>
+          <img src="https://picsum.photos/seed/hackathon/800/600" alt="Participants working on laptops during a hackathon">
+          <figcaption>HackSprint — Coding Marathon</figcaption>
+        </figure>
+        <figure>
+          <img src="https://picsum.photos/seed/sports-meet/800/600" alt="Relay race on the main ground with cheering crowd">
+          <figcaption>Sports Meet — Finals</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Made with ❤️ for our campus • Contact: fest@college.edu
+  </footer>
+</body>
+</html>
